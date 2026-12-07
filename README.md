@@ -667,7 +667,7 @@ The system was considered operational when:
 - Quaternion PID recovered from a 75° pitch.
 - Euler gimbal-lock torque exceeded the quaternion command by a large margin.
 - Step commands were tracked by the inner loop.
-- Figure-eight mean position error stayed small after takeoff.
+- Figure eight mean position error stayed small after takeoff.
 - Presentation figures and animations could be regenerated.
 
 ```bash
