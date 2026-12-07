@@ -526,7 +526,7 @@ UAV attitude stabilization and trajectory tracking.
 
 ### 15.1 Attitude Recovery Results
 
-The quaternion implementation demonstrated:
+The quaternion implementation demonstrated :
 
 - Unit-quaternion kinematics
 - IMU-based attitude observation
