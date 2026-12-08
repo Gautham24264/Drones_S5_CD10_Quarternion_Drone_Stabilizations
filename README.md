@@ -129,7 +129,7 @@ https://ieeexplore.ieee.org/document/4608934
 
 ---
 
-# 4. Research Gap
+# 4. Research Gap:
 
 Existing UAV attitude-control approaches often depend on advanced nonlinear
 laws, Lyapunov-based adaptation, gimbal systems, or highly developed
